@@ -16,7 +16,7 @@
 <p align="center">
   <b><a href="https://devpost.com/software/socialeyes-lkw3nq">SocialEYES</a></b> · irl dating-app concept using wearable devices<br />
   <b><a href="https://devpost.com/software/act-one-upg62n">Act One</a></b> · Multiplayer AR situation game with an AI director<br />
-  <b><a href="https://github.com/KritikaDas6/DesignAr-VisionaryLoop">Imagink</a>a></b> · Generative AI-powered AR art tracing on Snap Spectacles. Showcased during Lens Fest 2025<br />
+  <b><a href="https://github.com/KritikaDas6/DesignAr-VisionaryLoop">Imagink</a></b> · Generative AI-powered AR art tracing on Snap Spectacles. Showcased during Lens Fest 2025<br />
   <b><a href="https://devpost.com/software/digifood">HoloDine</a></b> · Immersive AR dining experience<br />
   <b>Smart Trash</b> · Computer vision for automated waste detection · 1st place<br/>
   <b><a href="https://devpost.com/software/wikwalk">WikWalk</a></b> · Google Maps, reimagined with safety-aware routing for women walking alone<br/>
