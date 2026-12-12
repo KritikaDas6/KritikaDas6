@@ -11,15 +11,15 @@
   <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,swift,react,unity,blender,aws,supabase,git&perline=11" alt="Python, TypeScript, JavaScript, C++, Swift, React, Unity, Blender, AWS, Supabase, Git" />
 </p>
 
-<h3 align="center">Selected builds</h3>
+<h3 align="center">Recent builds</h3>
 
 <p align="center">
-  <b><a href="https://devpost.com/software/socialeyes-lkw3nq">SocialEYES</a></b> · Smart glasses for real-world human connection<br />
-  <b><a href="https://devpost.com/software/act-one-upg62n">Act One</a></b> · Multiplayer AR rehearsal studio with an AI director<br />
-  <b>Imagink</b> · Generative AI-powered AR art tracing on Snap Spectacles<br />
+  <b><a href="https://devpost.com/software/socialeyes-lkw3nq">SocialEYES</a></b> · irl dating-app concept using wearable devices<br />
+  <b><a href="https://devpost.com/software/act-one-upg62n">Act One</a></b> · Multiplayer AR situation game with an AI director<br />
+  <b><a href="https://github.com/KritikaDas6/DesignAr-VisionaryLoop">Imagink</a>a></b> · Generative AI-powered AR art tracing on Snap Spectacles. Showcased during Lens Fest 2025<br />
   <b><a href="https://devpost.com/software/digifood">HoloDine</a></b> · Immersive AR dining experience<br />
-  <b>Smart Trash</b> · Computer vision for automated waste detection · 1st place<br />
-  <b><a href="https://devpost.com/software/wikwalk">WikWalk</a></b> · Safety-focused navigation for students
+  <b>Smart Trash</b> · Computer vision for automated waste detection · 1st place<br/>
+  <b><a href="https://devpost.com/software/wikwalk">WikWalk</a></b> · Google Maps, reimagined with safety-aware routing for women walking alone<br/>
 </p>
 
 <p align="center">
